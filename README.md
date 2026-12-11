@@ -7,8 +7,8 @@ di sistem Google.
 
 **Bukti keamanan:**
 - Discan oleh 67 mesin antivirus via VirusTotal — 0 terdeteksi berbahaya
-  🔗 [Lihat hasil scan](https://www.virustotal.com/gui/file/1ca442a1c99315b3f4d5a4f0bd4b9bd6164db7433c69e9e1d895242dab471c02)
-- SHA256 checksum: `1ca442a1c99315b3f4d5a4f0bd4b9bd6164db7433c69e9e1d895242dab471c02`
+  🔗 [Lihat hasil scan](https://www.virustotal.com/gui/file/39eb74d367017df30fc1a2816e55b1748040d90168e41fa76235a841b4d4c6d2/details)
+- SHA256 checksum: `39eb74d367017df30fc1a2816e55b1748040d90168e41fa76235a841b4d4c6d2`
   (Verifikasi file yang kamu download sama dengan yang di-publish di sini)
 
 Jika Play Protect menampilkan warning saat instalasi, kamu bisa pilih 
